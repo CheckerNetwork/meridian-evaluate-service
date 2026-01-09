@@ -4,8 +4,8 @@
     "test": "standard"
   },
   "dependencies": {
-    "@glif/filecoin-address": "^2.0.43",
-    "ethers": "^5.7.2",
+    "@glif/filecoin-address": "^4.0.0",
+    "ethers": "^6.16.0",
     "web3.storage": "^4.5.5"
   },
   "devDependencies": {
